@@ -19,8 +19,9 @@ pip install pandas
 ## Ejemplo de formato en `pelis.csv`
 ```csv
 Nombre,Calificacion
-Interestelar,10
-El Padrino,9
-Spirited Away,9
-Toy Story,8
+Mad Max,8.1
+Entre Navajas Y Secretos,7.9
+Venom,6.6
+Crepusculo,5.4
+The Room,3.6
 ```
